@@ -2,121 +2,148 @@
   <h1>Cássio Rodrigo Soares do Prado</h1>
   <h3>Senior .NET Software Engineer &amp; Solutions Architect</h3>
   <p>
-    <strong>C# &bull; .NET (Framework to .NET 10) &bull; Clean Architecture &amp; CQRS &bull; SQL Server, Oracle &amp; PostgreSQL Tuning &bull; Rust, Python &amp; Applied AI</strong>
+    <strong>Enterprise C# &amp; .NET (Framework to .NET 10) &bull; Clean Architecture &amp; CQRS &bull; SQL Server, Oracle &amp; PostgreSQL Tuning</strong><br />
+    <em>Differentiators: Rust &amp; Python Distributed Engines &bull; Mission-Critical Infrastructure &amp; Security &bull; Self-Hosted AI (RAG, pgvector &amp; MCP)</em>
   </p>
 
   <p>
     <a href="https://www.linkedin.com/in/cassiorsp" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-cassiorsp-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
+    <a href="https://crsp.dev" target="_blank">
+      <img src="https://img.shields.io/badge/Website-crsp.dev-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="crsp.dev" />
+    </a>
     <a href="mailto:cassiorsp@gmail.com">
       <img src="https://img.shields.io/badge/Email-cassiorsp%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
+    <a href="https://donc.com.br/" target="_blank">
+      <img src="https://img.shields.io/badge/Current-Donc_Tecnologia-0052CC?style=for-the-badge&logo=dotnet&logoColor=white" alt="Donc Tecnologia" />
+    </a>
     <a href="https://www.linkedin.com/in/cassiorsp" target="_blank">
-      <img src="https://img.shields.io/badge/Status-Open_to_Remote_(BR_%26_LATAM)-10B981?style=for-the-badge" alt="Open to Remote Opportunities" />
+      <img src="https://img.shields.io/badge/Open_to_Remote-Brazil_%26_LATAM-10B981?style=for-the-badge" alt="Open to Remote" />
     </a>
   </p>
 </div>
 
----
-
-### 🎯 Resumo Executivo
-
-Engenheiro e Arquiteto de Software com **21+ anos de trajetória em Tecnologia da Informação** e **11+ anos focados em engenharia de software corporativo de missão crítica** no ecossistema Microsoft (**C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI**).
-
-Combino rigor arquitetural (**Clean Architecture, SOLID, DDD tático e CQRS estrito**) com domínio profundo de **performance em bancos de dados relacionais (SQL Server, Oracle e PostgreSQL)**, infraestrutura resiliente (**Windows Server/IIS, Linux LPI, Docker, segurança de borda**) e sistemas modernos poliglotas (**Rust, Python, RAG com `pgvector`, servidores MCP e LLMs locais**). Experiência comprovada em ambientes transacionais de alta concorrência — incluindo plataformas corporativas B2B e sistemas de **leilões e concessões no ecossistema da B3 e setor elétrico** — aliada a **15+ anos como professor e mentor técnico** no Senac São Paulo e programa Microsoft *Students to Business (S2B)*.
-
 <details>
-  <summary><strong>🇺🇸 Read Executive Summary &amp; Profile in English (Click to expand)</strong></summary>
+  <summary><strong>🇧🇷 Ler Perfil Executivo Completo em Português (Clique para expandir)</strong></summary>
   <br />
-  <blockquote>
-    <p>
-      <strong>Senior .NET Software Engineer &amp; Solutions Architect</strong> with <strong>21+ years in IT</strong> and <strong>11+ years building mission-critical enterprise software</strong> across the Microsoft stack (<strong>C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI</strong>) and polyglot distributed systems (<strong>Rust, Python, Docker, Linux</strong>).
-    </p>
-    <ul>
-      <li><strong>Architecture &amp; Backend:</strong> Clean Architecture, strict CQRS, SOLID, RESTful APIs, high-concurrency microservices, idempotent B2B integrations, and auction/concession platforms operating in the <strong>B3 (Brazilian Stock Exchange) &amp; energy sector</strong> ecosystem.</li>
-      <li><strong>Database Performance &amp; Data Engineering:</strong> Execution plan diagnostics, composite indexing, temporal partitioning, deadlock resolution, and zero-downtime data migrations across <strong>SQL Server, Oracle, and PostgreSQL (including <code>pgvector</code>)</strong>.</li>
-      <li><strong>Security, Infrastructure &amp; Applied AI:</strong> Real-time Intrusion Prevention Systems (IPS), IIS/Windows &amp; Linux hardening, Disaster Recovery (DR), self-hosted local LLM pipelines (<strong>Ollama GPU</strong>), semantic RAG, and <strong>Model Context Protocol (MCP)</strong> tooling.</li>
-      <li><strong>Work Preference:</strong> Remote roles across Brazil &amp; LATAM / international async-first engineering teams (advanced technical English reading/writing).</li>
-    </ul>
-  </blockquote>
+
+  <h3>🎯 Resumo Executivo</h3>
+  <p>
+    <strong>Senior .NET Software Engineer &amp; Solutions Architect</strong> com <strong>21+ anos em Tecnologia da Informação</strong> e <strong>11+ anos dedicados à engenharia e arquitetura de software corporativo de missão crítica</strong> no ecossistema Microsoft (<strong>C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI</strong>).
+  </p>
+  <p>
+    Uno rigor arquitetural (<strong>Clean Architecture, SOLID e CQRS estrito</strong>) a diferenciais raros de engenharia ponta a ponta: <strong>tuning profundo de bancos de dados (SQL Server, Oracle e PostgreSQL)</strong>, infraestrutura e segurança de servidores (<strong>Windows Server/IIS, Linux LPI 1 &amp; 2, Docker, pfSense</strong>) e sistemas distribuídos poliglotas com <strong>Rust, Python, RAG vetorial (<code>pgvector</code>), servidores MCP e LLMs locais</strong>. Experiência comprovada em operações B2B de alta concorrência e sistemas de <strong>leilões e concessões no ecossistema da B3 e setor elétrico</strong>, somada a <strong>15+ anos como professor e mentor técnico</strong> no Senac São Paulo e programa Microsoft <em>Students to Business (S2B)</em>.
+  </p>
+
+  <h3>🏗️ Projetos Autorais em Destaque</h3>
+  <ul>
+    <li><strong><a href="https://github.com/cassiorsp/CRSPIPS">CRSPIPS</a> (.NET 10 &bull; Clean Architecture &bull; Cybersecurity):</strong> Sistema de Prevenção de Intrusão (IPS) em tempo real para Windows Server &amp; IIS, correlacionando logs IIS/<code>HTTP.sys</code>/Eventos do Windows com bloqueio automatizado no Windows Firewall, punição progressiva, GeoIP2 e telemetria de App Pools.</li>
+    <li><strong>WDOCopilot (Rust &bull; Python FastAPI/WebSockets &bull; PostgreSQL <code>pgvector</code> &bull; Redis 7 &bull; MCP):</strong> Copiloto quantitativo multimodal (conversacional, visual e auditivo) 100% <em>Read-Only</em> e custo zero em APIs para análise em tempo real de Mini Dólar Futuro (WDO) na B3, processando binários de baixa latência e +100.500 candles M1 com busca semântica vetorial e roteamento multi-LLM. <em>(Repositório privado de P&amp;D — walkthrough arquitetural disponível sob demanda)</em>.</li>
+    <li><strong><a href="https://github.com/cassiorsp/CRSPVagas">CRSPVagas</a> (Rust Axum/Tokio &bull; Python Playwright/Ollama &bull; CQRS &bull; PostgreSQL 17):</strong> Plataforma distribuída self-hosted separando motor concorrente de descoberta em Rust (deduplicação <code>SHA-256</code>) e worker assíncrono de IA local em Python, com criptografia simétrica <strong>Fernet</strong> interoperável Rust↔Python e SPA em Vue.js 3.</li>
+  </ul>
+
+  <h3>📈 Impacto Real em Produção &amp; Trajetória</h3>
+  <ul>
+    <li><strong>SQL Server Tuning Crítico (<code>45–50s → &lt; 1s</code>):</strong> Reestruturação de planos de execução, índices compostos e particionamento temporal em consultas transacionais multiloja.</li>
+    <li><strong>Desoneração de SGBD &amp; CDN S3 (<code>Zero Data Loss</code>):</strong> Migração transacional em lotes (<code>500</code> registros) extraindo gigabytes de anexos binários do banco de produção para storage S3 dedicado.</li>
+    <li><strong>Processamento Resiliente de Mídia (<code>18 MB → &lt; 800 KB</code>):</strong> Solução definitiva para ~3.800 imagens <code>HEIC/HEIF</code> via pipeline isolado com <code>Magick.NET</code> (normalização EXIF/sRGB).</li>
+    <li><strong>Atuação:</strong> Senior Software Developer &amp; .NET Architect na <strong>Donc Tecnologia</strong> (atual) &bull; Senior Full-Stack C# Developer na <strong>Paradigma Business Solutions</strong> (sistemas críticos B3 &amp; setor elétrico) &bull; Consultor na <strong>CRSP</strong> &bull; Professor no <strong>Senac-SP / Microsoft S2B</strong> (15+ anos).</li>
+  </ul>
 </details>
 
 ---
 
-### 🏗️ Projetos Autorais &amp; Arquitetura Open-Source (Proof of Work)
+### 🎯 Executive Summary
+
+**Senior .NET Software Engineer & Solutions Architect** with **21+ years in IT** and **11+ years designing, modernizing, and scaling mission-critical enterprise software** in the Microsoft ecosystem (**C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI**).
+
+I pair clean, pragmatic software architecture (**Clean Architecture, SOLID, Tactical DDD, Strict CQRS**) with hands-on mastery of what runs beneath the application layer: **high-concurrency database tuning (SQL Server, Oracle, PostgreSQL)**, **production infrastructure & edge security (Windows Server/IIS, Linux LPI, Docker)**, and **polyglot high-performance engineering with Rust, Python, Vector RAG (`pgvector`), local GPU LLMs, and Model Context Protocol (MCP)**. Proven track record across high-volume B2B operations and **regulated auction & concession platforms in the B3 (Brazilian Stock Exchange) and energy sector**, backed by **15+ years teaching software engineering** at Senac São Paulo & Microsoft *Students to Business (S2B)*.
+
+---
+
+### 🏗️ Featured Engineering & Architecture Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/cassiorsp/CRSPIPS">CRSPIPS</a> — Real-Time IPS (.NET 10)</h4>
+    <td width="33%" valign="top">
+      <h4>🛡️ <a href="https://github.com/cassiorsp/CRSPIPS">CRSPIPS</a></h4>
+      <p><strong>Real-Time Windows &amp; IIS Intrusion Prevention System</strong></p>
       <p>
         <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
         <img src="https://img.shields.io/badge/Clean_Architecture-0F172A?style=flat-square" alt="Clean Architecture" />
-        <img src="https://img.shields.io/badge/Cybersecurity-DC2626?style=flat-square" alt="Cybersecurity" />
-      </p>
-      <p>
-        Sistema de Prevenção de Intrusão (IPS) em tempo real para <strong>Windows Server &amp; IIS</strong> estruturado em <strong>Clean Architecture</strong> (<code>Domain</code>, <code>Application</code>, <code>Infrastructure</code>, <code>Web</code>, <code>Worker</code>):
+        <img src="https://img.shields.io/badge/Security-DC2626?style=flat-square" alt="Security" />
       </p>
       <ul>
-        <li>Correlação contínua de logs do IIS, <code>HTTP.sys</code> e Eventos de Segurança do Windows.</li>
-        <li>Automação direta no <strong>Windows Firewall</strong> com punição progressiva por reincidência e bloqueio híbrido (ativo/reativo).</li>
-        <li>Geolocalização automatizada (MaxMind GeoLite2), feeds globais (Spamhaus/DShield), modo de simulação seguro e telemetria de CPU/RAM de Application Pools.</li>
+        <li>Structured in <strong>Clean Architecture</strong> (<code>Domain</code>, <code>Application</code>, <code>Infrastructure</code>, <code>Web</code>, <code>Worker</code>) on <strong>C# / .NET 10</strong>.</li>
+        <li>Real-time log correlation across IIS, <code>HTTP.sys</code>, and Windows Security Event Logs.</li>
+        <li>Automated <strong>Windows Firewall</strong> rule orchestration, progressive recidivism blocking, dry-run simulation mode, MaxMind GeoIP2, and live IIS App Pool CPU/RAM telemetry.</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
-      <h4>⚙️ <a href="https://github.com/cassiorsp/CRSPVagas">CRSPVagas</a> — Distributed CQRS &amp; Local AI Engine</h4>
+    <td width="34%" valign="top">
+      <h4>📊 WDOCopilot <em>(Private R&amp;D)</em></h4>
+      <p><strong>Real-Time B3 Futures Quantitative &amp; Multimodal AI Copilot</strong></p>
       <p>
-        <img src="https://img.shields.io/badge/Rust_Axum_%2B_Tokio-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Rust_Tokio-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/FastAPI_%2B_WS-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/pgvector_%2B_Redis-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+      </p>
+      <ul>
+        <li><strong>100% Read-Only</strong> conversational, visual, and voice copilot for B3 Mini USD Futures (<code>WDO</code>).</li>
+        <li>Low-latency <strong>Rust engine</strong> parsing binary market journals + <strong>Python FastAPI/WebSocket</strong> streaming backend.</li>
+        <li>Semantic <strong>RAG over 100,500+ M1 candles</strong> (178+ sessions) via <strong>PostgreSQL <code>pgvector</code></strong>, Redis 7, local <strong>Ollama GPU</strong> embeddings, and a Zero-Copy multi-provider <strong>MCP Router</strong>.</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚙️ <a href="https://github.com/cassiorsp/CRSPVagas">CRSPVagas</a></h4>
+      <p><strong>Polyglot CQRS Discovery &amp; Local AI Triage Platform</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust_Axum_%2B_SQLx-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust Axum" />
         <img src="https://img.shields.io/badge/Python_%2B_Ollama-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/PostgreSQL_17-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 17" />
       </p>
-      <p>
-        Plataforma distribuída 100% self-hosted aplicando <strong>Clean Architecture</strong> e <strong>CQRS estrito</strong> em arquitetura poliglota:
-      </p>
       <ul>
-        <li><strong>Engine Concorrente em Rust (Axum + SQLx + Tokio):</strong> Varredura assíncrona multi-fonte, normalização de URLs e deduplicação determinística via <code>SHA-256</code>.</li>
-        <li><strong>Worker de IA Local em Python:</strong> Triagem sem custo de API via <strong>Ollama GPU</strong>, geração dinâmica de PDFs e automação auditável com Playwright.</li>
-        <li><strong>Segurança Interoperável:</strong> Cofre de segredos com criptografia simétrica <strong>Fernet</strong> compartilhada entre Rust e Python + SPA em Vue.js 3.</li>
+        <li>Applies <strong>Clean Architecture &amp; Strict CQRS</strong> across a concurrent <strong>Rust (Axum/Tokio)</strong> discovery API and an async <strong>Python</strong> worker.</li>
+        <li>Deterministic <code>SHA-256</code> deduplication, local <strong>Ollama GPU</strong> scoring, dynamic PDF tailoring, and visual Playwright auditing.</li>
+        <li>Cross-language <strong>Fernet symmetric encryption</strong> vault shared seamlessly between Rust and Python + Vue.js 3 SPA.</li>
       </ul>
     </td>
   </tr>
 </table>
 
-> **P&D Aplicado em Sistemas Quantitativos & Tempo Real (B3 / FinTech):** Desenvolvimento de copilotos analíticos *read-only* de baixa latência (*WDOCopilot / CRSPTrade*) integrando **C#/.NET, Rust, FastAPI/WebSockets, Redis, PostgreSQL + `pgvector` (RAG)**, servidores **MCP** e inferência local em GPU.
+---
+
+### 📈 Production Engineering Case Studies
+
+* ⚡ **High-Impact SQL Server Tuning (`45–50s → < 1s`):** Diagnosed severe execution-plan regressions in a high-concurrency multi-tenant transactional search, eliminating bottlenecks via composite index redesign and temporal partitioning.
+* 📦 **Database Offloading & Dedicated S3 CDN (`Zero Data Loss`):** Architected a corporate CDN (`cdn.donc.com.br`) backed by S3 object storage and engineered a transactional batch migration worker (`500` records/batch) that safely extracted gigabytes of binary attachments from production databases, drastically shrinking backup windows and I/O pressure.
+* 🖼️ **Root-Cause Media Pipeline Engineering (`18 MB → < 800 KB`):** Traced ~3,800 corrupted production uploads to legacy `GDI+` limitations on modern `HEIC/HEIF` smartphone containers; deployed an isolated `Magick.NET` processing pipeline (EXIF orientation fix, sRGB normalization, and optimized compression).
+* 🔄 **Idempotent B2B Integrations at Scale:** Standardized REST APIs and background microservices with strict concurrency control, source-level idempotency guards, and active queue observability across major retail partners.
 
 ---
 
-### 📈 Destaques de Engenharia &amp; Impacto em Produção
+### 💼 Professional Experience & Technical Mentorship
 
-* ⚡ **SQL Server Tuning Crítico (`45–50s → < 1s`):** Diagnóstico profundo de planos de execução em busca transacional multiloja de alta concorrência, eliminando gargalos severos via redesenho de índices compostos e particionamento temporal.
-* 📦 **Desoneração de SGBD &amp; Arquitetura CDN + S3 (`Zero Data Loss`):** Concepção de CDN corporativa dedicada integrada a Object Storage S3 e criação de worker resiliente de migração em lotes transacionais (`500` registros/lote), extraindo gigabytes de anexos binários de dentro do banco de produção e reduzindo drasticamente janelas de backup e I/O.
-* 🖼️ **Engenharia de Causa Raiz no Processamento de Mídia (`18 MB → < 800 KB`):** Identificação de falha do `GDI+` legado ao lidar com contêineres modernos `HEIC/HEIF` (~3.800 registros afetados) e implementação de pipeline isolado com `Magick.NET` (normalização EXIF, conversão sRGB e compressão otimizada).
-* 🔄 **Integrações B2B Idempotentes em Escala:** Padronização de APIs e microsserviços com controle estrito de concorrência, idempotência na origem e observabilidade ativa de filas para operações varejistas críticas.
-
----
-
-### 💼 Trajetória Profissional &amp; Mentoria
-
-| Papel | Organização | Foco de Engenharia |
+| Role | Organization | Engineering Scope |
 | :--- | :--- | :--- |
-| **Senior Software Developer & .NET Architect** | **Donc Tecnologia** *(Remoto)* | Arquitetura e modernização de sistemas críticos em C#/.NET, APIs RESTful, Clean Architecture/CQRS, tuning de **SQL Server & Oracle**, Disaster Recovery (DR) e governança de alta disponibilidade (IIS/SSL). |
-| **Senior Full-Stack C# Developer** | **Paradigma Business Solutions** *(Remoto)* | Engenharia de sistemas de missão crítica para **leilões e concessões no ambiente da B3 e setor elétrico**, com foco em alta performance, integridade transacional e escalabilidade .NET. |
-| **Consultor de Engenharia de Software & Infra** | **CRSP Tecnologia** | Desenvolvimento corporativo sob medida em C#/.NET, tuning de SGBDs, automação de processos, redes corporativas e hardening de servidores Windows e Linux. |
-| **Professor & Mentor de Engenharia de Software** | **Senac São Paulo / Microsoft S2B** *(15+ anos)* | Formação técnica prática em C#, POO, ASP.NET MVC, Clean Code, arquitetura de software, SQL Server e preparação oficial Microsoft (*Students to Business*). |
+| **Senior Software Developer & .NET Architect** | **Donc Tecnologia** *(Remote)* | Enterprise .NET architecture & modernization, domain-driven REST APIs, Clean Architecture/CQRS, **SQL Server & Oracle** performance tuning, Disaster Recovery (DR), and high-availability IIS/SSL governance. |
+| **Senior Full-Stack C# Developer** | **Paradigma Business Solutions** *(Remote)* | Mission-critical C#/.NET platforms powering **regulated auctions and concessions in the B3 (Brazilian Stock Exchange) and electric energy sector**, focused on transactional integrity and high throughput. |
+| **Software Engineering & Infrastructure Consultant** | **CRSP Tecnologia** | Custom C#/.NET enterprise systems, relational database tuning, process automation, corporate networking, and Windows/Linux server hardening. |
+| **Software Engineering Professor & Mentor** | **Senac São Paulo / Microsoft S2B** *(15+ yrs)* | Corporate training and developer mentorship in C#, OOP, ASP.NET MVC, Clean Code, software architecture, SQL Server, and official Microsoft *Students to Business* certification tracks. |
 
 ---
 
-### 🛠️ Matriz Tecnológica
+### 🛠️ Technical Stack
 
 ```text
-├── Ecossistema .NET & Backend  : C# | .NET 10 / .NET Core / .NET Framework | ASP.NET Core | Web API | Blazor | .NET MAUI | Razor
-├── Arquitetura & Padrões       : Clean Architecture | CQRS | SOLID | DDD (Tactical) | Microservices | REST | Idempotency
-├── Bancos de Dados & Tuning    : SQL Server (Execution Plans, Indexing, Deadlocks) | Oracle | PostgreSQL 17 + pgvector | Redis | SQLite
-├── Poliglota & Sistemas        : Rust (Axum, Tokio, SQLx) | Python (FastAPI, Playwright, Async Workers) | PowerShell | Bash
-├── IA Aplicada & Agentes       : Local LLMs (Ollama GPU, Qwen) | RAG Semântico | Model Context Protocol (MCP) | Multi-Agent Workflows
-├── Frontend & Web              : Vue.js 3 | Blazor | JavaScript / TypeScript | Bootstrap | HTML5 / CSS3
-└── Cloud, DevOps & Segurança   : Docker | Linux (LPI 1 & 2) | Windows Server & IIS Tuning | Azure & AWS Foundations | S3 | pfSense
+├── Core .NET & Backend        : C# | .NET 10 / .NET Core / .NET Framework | ASP.NET Core | Web API | Blazor | .NET MAUI | Razor
+├── Architecture & Patterns    : Clean Architecture | Strict CQRS | SOLID | Tactical DDD | Microservices | REST | Idempotency
+├── Databases & Performance    : SQL Server (Execution Plans, Indexing, Deadlocks) | Oracle | PostgreSQL 17 + pgvector | Redis | SQLite
+├── Polyglot Systems Edge      : Rust (Axum, Tokio, SQLx, Binary Parsers) | Python (FastAPI, WebSockets, Playwright) | PowerShell | Bash
+├── Applied AI & Agentic Tech  : Self-Hosted LLMs (Ollama GPU, Qwen) | Vector RAG | Model Context Protocol (MCP) | Multi-LLM Routing
+├── Frontend & UI              : Vue.js 3 | Blazor | TypeScript / JavaScript (ES6+) | Bootstrap | HTML5 / CSS3
+└── Infra, Cloud & Security    : Docker | Linux (LPI 1 & 2) | Windows Server & IIS Tuning | Azure & AWS Foundations | S3 | pfSense
 ```
 
-**Formação Acadêmica:** Graduação em Análise e Desenvolvimento de Sistemas — *Universidade Anhembi Morumbi*
+**Education:** B.Tech. in Systems Analysis and Development — *Universidade Anhembi Morumbi*
