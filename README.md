@@ -49,6 +49,32 @@
     <li><strong>SQL Server Tuning Crítico (<code>45–50s → &lt; 1s</code>):</strong> Reestruturação de planos de execução, índices compostos e particionamento temporal em consultas transacionais multiloja.</li>
     <li><strong>Desoneração de SGBD &amp; CDN S3 (<code>Zero Data Loss</code>):</strong> Migração transacional em lotes (<code>500</code> registros) extraindo gigabytes de anexos binários do banco de produção para storage S3 dedicado.</li>
     <li><strong>Processamento Resiliente de Mídia (<code>18 MB → &lt; 800 KB</code>):</strong> Solução definitiva para ~3.800 imagens <code>HEIC/HEIF</code> via pipeline isolado com <code>Magick.NET</code> (normalização EXIF/sRGB).</li>
+
+
+---
+
+## Descrição profissional
+
+Programador Full Stack Sênior .NET com 27+ anos de experiência desde 1999 e 23+ anos no ecossistema .NET/C# desde 2003, com dedicação exclusiva desde 2008. Atuo ponta a ponta em C#, ASP.NET Core, Razor Pages, Blazor e SQL Server, unindo desenvolvimento, arquitetura corporativa (10+ anos), bancos de dados e performance tuning (18+ anos), infraestrutura Windows Server/IIS e Linux, e IA aplicada com LLMs locais, RAG, agentes e MCP (2+ anos intensivos).
+
+Em produção, reduzi buscas transacionais multiloja em SQL Server de 45–50 segundos para menos de 1 segundo, migrei anexos binários do banco para CDN/S3 com zero data loss, corrigi pipeline de mídia HEIC de cerca de 18 MB para menos de 800 KB e padronizei integrações B2B idempotentes com grandes redes varejistas. Também atuei em plataformas críticas de leilões e concessões ligadas à B3 e ao setor elétrico.
+
+Meu diferencial é resolver o sistema inteiro, não só a tela ou a API: Clean Architecture, CQRS, SOLID e DDD; Entity Framework Core e T-SQL; modernização de legados; Windows Server/IIS, Active Directory, Linux/Ubuntu, Docker e pfSense; e sistemas poliglotas com Rust e Python quando desempenho ou concorrência exigem. Projetos autorais incluem CRSPIPS (IPS em tempo real para Windows Server/IIS em .NET 10), CRSPVagas (Rust, Python/Ollama, PostgreSQL e Vue.js), WDOCopilot/CRSPTrade (IA local, RAG com pgvector e dados da B3) e Free-LLM-Router-MCP. Foram cerca de 16 anos como professor e mentor técnico no Senac São Paulo e no Microsoft Students to Business, ciclo encerrado em mar/2026 para focar em desenvolvimento, LLMs e IA.
+
+Busco trabalho 100% remoto do Brasil, com prioridade para C#, ASP.NET, Razor, Blazor e SQL Server. Português nativo; inglês com leitura e escrita técnica avançadas e conversação básica.
+
+## Experiência profissional
+
+- **Senior Software Developer & .NET Architect — Donc Tecnologia** · jun/2025–atual · remoto PJ.
+- **Desenvolvedor Full-Stack C# Sênior — Paradigma Business Solutions** · ago/2022–jun/2023 · B3/setor elétrico.
+- **Consultor Full Stack .NET — CRSP Tecnologia** · jan/2008–ago/2022 · em paralelo à docência e a projetos.
+- **Professor/Mentor de TI — Senac São Paulo / Microsoft S2B** · ago/2010–mar/2026 · ciclo encerrado.
+
+## Formação
+
+- CST em Análise e Desenvolvimento de Sistemas — Anhembi Morumbi, 2018–2020.
+- CST em Banco de Dados — UNINOVE, 2009–2011.
+- Técnico em Informática.
     <li><strong>Atuação:</strong> Senior Software Developer &amp; .NET Architect na <strong>Donc Tecnologia</strong> (atual) &bull; Senior Full-Stack C# Developer na <strong>Paradigma Business Solutions</strong> (sistemas críticos B3 &amp; setor elétrico) &bull; Consultor na <strong>CRSP</strong> &bull; Professor no <strong>Senac-SP / Microsoft S2B</strong> (cerca de 16 anos).</li>
   </ul>
 </details>
