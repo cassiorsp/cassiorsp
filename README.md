@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Cássio Rodrigo Soares do Prado</h1>
-  <h3>Senior .NET Software Engineer &amp; Solutions Architect</h3>
+  <h3>Programador Full Stack Sênior .NET | C#, ASP.NET Core, Razor, Blazor, SQL Server | Performance de Banco de Dados, Windows Server/IIS, Linux &amp; IA Aplicada</h3>
   <p>
     <strong>Enterprise C# &amp; .NET (Framework to .NET 10) &bull; Clean Architecture &amp; CQRS &bull; SQL Server, Oracle &amp; PostgreSQL Tuning</strong><br />
     <em>Differentiators: Rust &amp; Python Distributed Engines &bull; Mission-Critical Infrastructure &amp; Security &bull; Self-Hosted AI (RAG, pgvector &amp; MCP)</em>
@@ -31,10 +31,10 @@
 
   <h3>🎯 Resumo Executivo</h3>
   <p>
-    <strong>Senior .NET Software Engineer &amp; Solutions Architect</strong> com <strong>21+ anos em Tecnologia da Informação</strong> e <strong>11+ anos dedicados à engenharia e arquitetura de software corporativo de missão crítica</strong> no ecossistema Microsoft (<strong>C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI</strong>).
+    <strong>Programador Full Stack Sênior .NET | C#, ASP.NET Core, Razor, Blazor, SQL Server | Performance de Banco de Dados, Windows Server/IIS, Linux &amp; IA Aplicada</strong> com <strong>27+ anos em Tecnologia da Informação</strong> e <strong>10+ anos dedicados à engenharia e arquitetura de software corporativo de missão crítica</strong> no ecossistema Microsoft (<strong>C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI</strong>).
   </p>
   <p>
-    Uno rigor arquitetural (<strong>Clean Architecture, SOLID e CQRS estrito</strong>) a diferenciais raros de engenharia ponta a ponta: <strong>tuning profundo de bancos de dados (SQL Server, Oracle e PostgreSQL)</strong>, infraestrutura e segurança de servidores (<strong>Windows Server/IIS, Linux LPI 1 &amp; 2, Docker, pfSense</strong>) e sistemas distribuídos poliglotas com <strong>Rust, Python, RAG vetorial (<code>pgvector</code>), servidores MCP e LLMs locais</strong>. Experiência comprovada em operações B2B de alta concorrência e sistemas de <strong>leilões e concessões no ecossistema da B3 e setor elétrico</strong>, somada a <strong>15+ anos como professor e mentor técnico</strong> no Senac São Paulo e programa Microsoft <em>Students to Business (S2B)</em>.
+    Uno rigor arquitetural (<strong>Clean Architecture, SOLID e CQRS estrito</strong>) a diferenciais raros de engenharia ponta a ponta: <strong>tuning profundo de bancos de dados (SQL Server, Oracle e PostgreSQL)</strong>, infraestrutura e segurança de servidores (<strong>Windows Server/IIS, Linux LPI 1 &amp; 2, Docker, pfSense</strong>) e sistemas distribuídos poliglotas com <strong>Rust, Python, RAG vetorial (<code>pgvector</code>), servidores MCP e LLMs locais</strong>. Experiência comprovada em operações B2B de alta concorrência e sistemas de <strong>leilões e concessões no ecossistema da B3 e setor elétrico</strong>, somada a <strong>cerca de 16 anos como professor e mentor técnico</strong> no Senac São Paulo e programa Microsoft <em>Students to Business (S2B)</em>.
   </p>
 
   <h3>🏗️ Projetos Autorais em Destaque</h3>
@@ -49,7 +49,7 @@
     <li><strong>SQL Server Tuning Crítico (<code>45–50s → &lt; 1s</code>):</strong> Reestruturação de planos de execução, índices compostos e particionamento temporal em consultas transacionais multiloja.</li>
     <li><strong>Desoneração de SGBD &amp; CDN S3 (<code>Zero Data Loss</code>):</strong> Migração transacional em lotes (<code>500</code> registros) extraindo gigabytes de anexos binários do banco de produção para storage S3 dedicado.</li>
     <li><strong>Processamento Resiliente de Mídia (<code>18 MB → &lt; 800 KB</code>):</strong> Solução definitiva para ~3.800 imagens <code>HEIC/HEIF</code> via pipeline isolado com <code>Magick.NET</code> (normalização EXIF/sRGB).</li>
-    <li><strong>Atuação:</strong> Senior Software Developer &amp; .NET Architect na <strong>Donc Tecnologia</strong> (atual) &bull; Senior Full-Stack C# Developer na <strong>Paradigma Business Solutions</strong> (sistemas críticos B3 &amp; setor elétrico) &bull; Consultor na <strong>CRSP</strong> &bull; Professor no <strong>Senac-SP / Microsoft S2B</strong> (15+ anos).</li>
+    <li><strong>Atuação:</strong> Senior Software Developer &amp; .NET Architect na <strong>Donc Tecnologia</strong> (atual) &bull; Senior Full-Stack C# Developer na <strong>Paradigma Business Solutions</strong> (sistemas críticos B3 &amp; setor elétrico) &bull; Consultor na <strong>CRSP</strong> &bull; Professor no <strong>Senac-SP / Microsoft S2B</strong> (cerca de 16 anos).</li>
   </ul>
 </details>
 
@@ -57,9 +57,9 @@
 
 ### 🎯 Executive Summary
 
-**Senior .NET Software Engineer & Solutions Architect** with **21+ years in IT** and **11+ years designing, modernizing, and scaling mission-critical enterprise software** in the Microsoft ecosystem (**C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI**).
+**Senior .NET Software Engineer & Solutions Architect** with **27+ years in IT** and **10+ years designing, modernizing, and scaling mission-critical enterprise software** in the Microsoft ecosystem (**C#, ASP.NET Core, .NET 10, Blazor, .NET MAUI**).
 
-I pair clean, pragmatic software architecture (**Clean Architecture, SOLID, Tactical DDD, Strict CQRS**) with hands-on mastery of what runs beneath the application layer: **high-concurrency database tuning (SQL Server, Oracle, PostgreSQL)**, **production infrastructure & edge security (Windows Server/IIS, Linux LPI, Docker)**, and **polyglot high-performance engineering with Rust, Python, Vector RAG (`pgvector`), local GPU LLMs, and Model Context Protocol (MCP)**. Proven track record across high-volume B2B operations and **regulated auction & concession platforms in the B3 (Brazilian Stock Exchange) and energy sector**, backed by **15+ years teaching software engineering** at Senac São Paulo & Microsoft *Students to Business (S2B)*.
+I pair clean, pragmatic software architecture (**Clean Architecture, SOLID, Tactical DDD, Strict CQRS**) with hands-on mastery of what runs beneath the application layer: **high-concurrency database tuning (SQL Server, Oracle, PostgreSQL)**, **production infrastructure & edge security (Windows Server/IIS, Linux LPI, Docker)**, and **polyglot high-performance engineering with Rust, Python, Vector RAG (`pgvector`), local GPU LLMs, and Model Context Protocol (MCP)**. Proven track record across high-volume B2B operations and **regulated auction & concession platforms in the B3 (Brazilian Stock Exchange) and energy sector**, backed by **about 16 years teaching software engineering** at Senac São Paulo & Microsoft *Students to Business (S2B)*.
 
 ---
 
@@ -146,4 +146,4 @@ I pair clean, pragmatic software architecture (**Clean Architecture, SOLID, Tact
 └── Infra, Cloud & Security    : Docker | Linux (LPI 1 & 2) | Windows Server & IIS Tuning | Azure & AWS Foundations | S3 | pfSense
 ```
 
-**Education:** B.Tech. in Systems Analysis and Development — *Universidade Anhembi Morumbi*
+**Education:** B.Tech. in Systems Analysis and Development — *Universidade Anhembi Morumbi*  <h3>Programador Full Stack Sênior .NET | C#, ASP.NET Core, Razor, 
