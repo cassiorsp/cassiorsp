@@ -147,3 +147,21 @@ I pair clean, pragmatic software architecture (**Clean Architecture, SOLID, Tact
 ```
 
 **Education:** B.Tech. in Systems Analysis and Development — *Universidade Anhembi Morumbi*  <h3>Programador Full Stack Sênior .NET | C#, ASP.NET Core, Razor, 
+
+
+---
+
+## Experiência profissional (LinkedIn)
+
+**Cássio Rodrigo Soares do Prado** — Programador Full Stack Sênior .NET | C#, ASP.NET Core, Razor, Blazor, SQL Server | Performance de Banco de Dados, Windows Server/IIS, Linux & IA Aplicada. Itupeva/SP, Brasil · remoto. Contatos: cassiorsp@gmail.com · linkedin.com/in/cassiorsp · github.com/cassiorsp · crsp.dev
+
+- **Senior Software Developer & .NET Architect — Donc Tecnologia** · jun/2025–atual · remoto PJ. Desenvolvimento full stack C#/.NET, ASP.NET Core, Razor/Blazor, SQL Server/PostgreSQL, performance, Windows Server/IIS, Linux, Docker e IA aplicada; arquitetura como competência complementar.
+- **Desenvolvedor Full-Stack C# Sênior — Paradigma Business Solutions** · ago/2022–jun/2023. Sistemas críticos B3/setor elétrico, ASP.NET, SQL Server/performance, integrações e sustentação de legados.
+- **Consultor Full Stack .NET — CRSP Tecnologia** · jan/2008–ago/2022, em paralelo à docência e a projetos. Consultoria .NET/C#, SQL Server, Windows Server/IIS, Linux, integrações B2B e modernização de legados.
+- **Professor/Mentor de TI — Senac São Paulo / Microsoft S2B** · ago/2010–mar/2026, ciclo encerrado. Docência e mentoria em .NET/C#, bancos de dados e infraestrutura.
+
+**Formação:** CST em Análise e Desenvolvimento de Sistemas — Anhembi Morumbi (2018–2020); CST em Banco de Dados — UNINOVE (2009–2011); técnico em Informática.
+
+**Certificações:** Microsoft C#, ASP.NET MVC 5, Windows Store Apps, MTA/S2B, Windows Server, SQL Server, MOS, LPI 1/2, AZ-900, AWS Cloud Foundations, CCNA, Scrum/Kanban.
+
+**Idiomas:** português nativo; inglês com leitura/escrita técnica avançadas e conversação básica.
